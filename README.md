@@ -1,3 +1,15 @@
+> [!IMPORTANT]
+> **本仓库已归档，项目已迁移至统一新仓库：[naizhao/Pilot-Kit-Box](https://github.com/naizhao/Pilot-Kit-Box)**
+>
+> 新仓库统一收录 **V1–V5（含最新 V5.3）全代硬件资料、BOM 采购清单、3D 打印外壳、统一固件（ESP32-P4 / RP2040 / CC1312R）与新手入门指南**，请前往新仓库获取最新版本与提交 Issue / PR：
+> - 新统一仓库：<https://github.com/naizhao/Pilot-Kit-Box>
+> - 新版固件发布：<https://github.com/naizhao/Pilot-Kit-Box/releases>
+> - 网页烧板助手（支持 V5 / V4 / V3）：<https://updater.pilotkit.app>
+> - 贴片助手：<https://pcb.pilotkit.app>
+>
+> **This repository has been archived and superseded by [naizhao/Pilot-Kit-Box](https://github.com/naizhao/Pilot-Kit-Box).**
+> All hardware revisions (V1–V5 including V5.3), complete BOMs, 3D-printed enclosures, unified firmware releases, and documentation now live at <https://github.com/naizhao/Pilot-Kit-Box>.
+
 # Pilot Kit Box (ESP32-P4 Edition)
 
 <p align="center">
